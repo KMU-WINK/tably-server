@@ -8,7 +8,8 @@ public enum Club {
     KOBOT,
     D_ALPHA,
     DO_UM,
-    FOSCAR;
+    FOSCAR,
+    IGE_MOIM;
 
     @Override
     public String toString() {
@@ -22,6 +23,7 @@ public enum Club {
             case D_ALPHA -> "D-Alpha";
             case DO_UM -> "Do-Um";
             case FOSCAR -> "Foscar";
+            case IGE_MOIM -> "이게모임";
         };
     }
 }
